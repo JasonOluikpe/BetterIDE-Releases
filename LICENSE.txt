@@ -1,0 +1,72 @@
+BetterIDE License
+
+Copyright (c) 2026 Jason Oluikpe. All rights reserved.
+
+YOU MAY USE BETTERIDE. YOU MAY NOT EDIT, MODIFY, REBUILD, RECREATE, REVERSE
+ENGINEER, DECOMPILE, RESELL OR REDISTRIBUTE IT.
+
+The only exception is the one required for the third-party libraries described
+in section 3.
+
+BetterIDE is proprietary software. It is not open source. It is licensed to you,
+not sold, and no source code is provided or licensed. This license applies to
+the copy of BetterIDE it comes with. By installing or using that copy you agree
+to these terms. If you do not agree, do not install or use it.
+
+1. What you may do
+
+You may install and use BetterIDE, as distributed by Jason Oluikpe, on computers
+you own or control, for personal or commercial work. The files and programs you
+create with BetterIDE are yours, and this license claims no rights over them.
+You may copy BetterIDE only as needed to install it, use it and keep backups.
+
+2. What you may not do
+
+You may not do any of the following, in whole or in part, and you may not help or
+allow anyone else to do them:
+
+  a) edit or modify BetterIDE, or adapt, translate or create derivative works
+     of it;
+  b) rebuild, recompile or repackage BetterIDE;
+  c) recreate, clone or replicate BetterIDE;
+  d) reverse engineer, decompile or disassemble BetterIDE, or otherwise try to
+     obtain its source code;
+  e) sell or resell BetterIDE, or rent, lease, lend or sublicense it;
+  f) redistribute, share, publish, upload or mirror BetterIDE, with or without
+     charge, or offer it to others as a service;
+  g) copy BetterIDE, except as section 1 allows;
+  h) remove or change any copyright or license notice.
+
+The only exceptions are those in section 3, and any right the law gives you that
+an agreement cannot take away.
+
+3. Third-party components
+
+BetterIDE includes third-party software, listed in the THIRD-PARTY-NOTICES.txt
+file that comes with it. Each of those components is licensed under its own
+terms, not these, and nothing in this license limits the rights those terms give
+you.
+
+In particular, for the libraries used under the GNU Lesser General Public
+License version 3 (Qt, Qt for Python and Shiboken), you may modify them, replace
+the copies included with BetterIDE with your modified versions, and reverse
+engineer BetterIDE as far as needed to debug your modifications. This exception
+exists only for that purpose and gives you no other right to BetterIDE.
+
+4. Termination
+
+This license ends if you break its terms. You must then stop using BetterIDE and
+delete your copies.
+
+5. No warranty
+
+BetterIDE is provided "as is", without warranty of any kind, express or implied,
+including any warranty of merchantability, fitness for a particular purpose or
+non-infringement.
+
+6. Limitation of liability
+
+To the fullest extent the law allows, Jason Oluikpe is not liable for any
+damages, including lost data or lost profits, arising from BetterIDE or its use.
+
+Any right not expressly granted here is reserved.
